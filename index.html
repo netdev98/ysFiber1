@@ -1,0 +1,2853 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="YS Fiber – Blazing fast fiber internet for homes and businesses. Affordable plans, reliable connection, and 24/7 support. Subscribe now and experience the difference.">
+  <meta name="keywords"
+    content="YS Fiber, fiber internet, fast internet, home internet, business internet, fiber optic, internet provider, broadband">
+  <meta property="og:title" content="YS Fiber | Fast & Reliable Fiber Internet">
+  <meta property="og:description"
+    content="Experience blazing-fast fiber internet. Affordable plans for homes and businesses with 24/7 local support.">
+  <meta property="og:type" content="website">
+  <title>YS Fiber | Fast & Reliable Fiber Internet Provider</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    :root {
+      --electric: #00C2FF;
+      --electric-dark: #0096CC;
+      --electric-glow: rgba(0, 194, 255, 0.18);
+      --neon: #00FF88;
+      --neon-glow: rgba(0, 255, 136, 0.15);
+      --dark: #080E1A;
+      --dark-2: #0D1627;
+      --dark-3: #131F35;
+      --dark-4: #1A2840;
+      --panel: #0F1B30;
+      --panel-border: rgba(0, 194, 255, 0.14);
+      --text: #FFFFFF;
+      --text-mid: rgba(255, 255, 255, 0.72);
+      --text-muted: rgba(255, 255, 255, 0.45);
+      --border: rgba(255, 255, 255, 0.09);
+      --radius: 12px;
+      --radius-lg: 20px;
+      --shadow-blue: 0 8px 32px rgba(0, 194, 255, 0.15);
+      --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--dark);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden
+    }
+
+    ::-webkit-scrollbar {
+      width: 5px
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--dark-2)
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--electric-dark);
+      border-radius: 3px
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      background: rgba(8, 14, 26, 0.90);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--panel-border);
+      transition: background .3s
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none
+    }
+
+    .logo-mark {
+      width: 38px;
+      height: 38px;
+      background: var(--electric);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--dark);
+      letter-spacing: -0.5px;
+      flex-shrink: 0
+    }
+
+    .logo-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.3px
+    }
+
+    .logo-text span {
+      color: var(--electric)
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-mid);
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: .2s;
+      letter-spacing: 0.2px
+    }
+
+    .nav-links a:hover {
+      color: var(--electric)
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: none;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      transition: all .22s;
+      text-decoration: none;
+      white-space: nowrap;
+      letter-spacing: 0.2px
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border: 1.5px solid var(--panel-border);
+      color: var(--text-mid);
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 13px
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--electric);
+      color: var(--electric)
+    }
+
+    .btn-electric {
+      background: var(--electric);
+      color: var(--dark);
+      padding: 9px 20px;
+      border-radius: 8px;
+      font-size: 13px
+    }
+
+    .btn-electric:hover {
+      background: #33CEFF;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(0, 194, 255, 0.35)
+    }
+
+    .btn-lg {
+      padding: 14px 32px;
+      border-radius: 12px;
+      font-size: 15px
+    }
+
+    .btn-outline-e {
+      background: transparent;
+      border: 1.5px solid var(--electric);
+      color: var(--electric);
+      padding: 13px 28px;
+      border-radius: 12px;
+      font-size: 15px
+    }
+
+    .btn-outline-e:hover {
+      background: var(--electric-glow);
+      transform: translateY(-1px)
+    }
+
+    .btn-danger {
+      background: #FF4757;
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600
+    }
+
+    .btn-danger:hover {
+      background: #FF6B78;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(255, 71, 87, 0.35)
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px
+    }
+
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--electric);
+      border-radius: 1px;
+      transition: .3s
+    }
+
+    /* ── MOBILE MENU ── */
+    .mobile-menu {
+      position: fixed;
+      top: 68px;
+      left: 0;
+      right: 0;
+      background: var(--dark-2);
+      z-index: 999;
+      padding: 20px 5%;
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      border-bottom: 1px solid var(--panel-border)
+    }
+
+    .mobile-menu.open {
+      display: flex
+    }
+
+    .mobile-menu a {
+      color: var(--text-mid);
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--border)
+    }
+
+    .mobile-menu a:hover {
+      color: var(--electric)
+    }
+
+    .mobile-menu-btns {
+      display: flex;
+      gap: 10px;
+      padding-top: 10px
+    }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: var(--dark);
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding: 100px 5% 80px;
+      overflow: hidden
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%
+    }
+
+    /* animated fiber background */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none
+    }
+
+    .fiber-line {
+      position: absolute;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--electric), transparent);
+      opacity: 0;
+      animation: fiberMove 6s ease-in-out infinite
+    }
+
+    .fiber-line:nth-child(1) {
+      top: 20%;
+      width: 60%;
+      left: -10%;
+      animation-delay: 0s
+    }
+
+    .fiber-line:nth-child(2) {
+      top: 40%;
+      width: 80%;
+      left: -20%;
+      animation-delay: 1.5s
+    }
+
+    .fiber-line:nth-child(3) {
+      top: 60%;
+      width: 50%;
+      left: 20%;
+      animation-delay: 3s
+    }
+
+    .fiber-line:nth-child(4) {
+      top: 75%;
+      width: 70%;
+      left: -5%;
+      animation-delay: 4.5s
+    }
+
+    .fiber-line:nth-child(5) {
+      top: 85%;
+      width: 40%;
+      left: 30%;
+      animation-delay: 2s
+    }
+
+    @keyframes fiberMove {
+      0% {
+        opacity: 0;
+        transform: translateX(-100px)
+      }
+
+      30% {
+        opacity: 0.5
+      }
+
+      70% {
+        opacity: 0.5
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateX(200px)
+      }
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0, 194, 255, 0.08) 0%, transparent 70%);
+      top: 50%;
+      right: -5%;
+      transform: translateY(-50%);
+      pointer-events: none
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0, 194, 255, 0.10);
+      border: 1px solid rgba(0, 194, 255, 0.25);
+      color: var(--electric);
+      padding: 7px 16px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      background: var(--neon);
+      border-radius: 50%;
+      animation: blink 2s infinite
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: 0.3
+      }
+    }
+
+    .hero-content h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(34px, 4.5vw, 58px);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -1px;
+      margin-bottom: 20px
+    }
+
+    .hero-content h1 .highlight {
+      color: var(--electric);
+      position: relative;
+      display: inline-block
+    }
+
+    .hero-content p {
+      font-size: 17px;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 32px;
+      max-width: 480px
+    }
+
+    .hero-cta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 48px
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 0;
+      border: 1px solid var(--panel-border);
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--panel)
+    }
+
+    .hero-stat {
+      padding: 18px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      border-right: 1px solid var(--panel-border)
+    }
+
+    .hero-stat:last-child {
+      border-right: none
+    }
+
+    .hero-stat-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--electric)
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+      letter-spacing: 0.3px
+    }
+
+    /* speed visualizer */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .speed-ring-wrap {
+      position: relative;
+      width: 320px;
+      height: 320px
+    }
+
+    .speed-ring-wrap svg {
+      width: 100%;
+      height: 100%
+    }
+
+    .speed-center {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center
+    }
+
+    .speed-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1
+    }
+
+    .speed-unit {
+      font-size: 14px;
+      color: var(--text-muted);
+      letter-spacing: 1px
+    }
+
+    .speed-label {
+      font-size: 12px;
+      color: var(--electric);
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-top: 4px
+    }
+
+    .ping-badge {
+      position: absolute;
+      bottom: 20px;
+      right: -10px;
+      background: var(--dark-3);
+      border: 1px solid var(--neon);
+      border-radius: 12px;
+      padding: 10px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center
+    }
+
+    .ping-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--neon)
+    }
+
+    .ping-label {
+      font-size: 10px;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+      text-transform: uppercase
+    }
+
+    .uptime-badge {
+      position: absolute;
+      top: 10px;
+      left: -10px;
+      background: var(--dark-3);
+      border: 1px solid var(--electric);
+      border-radius: 12px;
+      padding: 10px 16px
+    }
+
+    .uptime-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--electric)
+    }
+
+    .uptime-label {
+      font-size: 10px;
+      color: var(--text-muted);
+      letter-spacing: 1px
+    }
+
+    /* ── MARQUEE ── */
+    .marquee-wrap {
+      background: var(--dark-3);
+      border-top: 1px solid var(--panel-border);
+      border-bottom: 1px solid var(--panel-border);
+      padding: 14px 0;
+      overflow: hidden;
+      white-space: nowrap
+    }
+
+    .marquee-inner {
+      display: inline-flex;
+      gap: 48px;
+      animation: marquee 22s linear infinite
+    }
+
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--text-mid);
+      font-weight: 500;
+      letter-spacing: 0.3px
+    }
+
+    .marquee-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--electric);
+      border-radius: 50%;
+      flex-shrink: 0
+    }
+
+    @keyframes marquee {
+      from {
+        transform: translateX(0)
+      }
+
+      to {
+        transform: translateX(-50%)
+      }
+    }
+
+    /* ── SECTIONS ── */
+    section {
+      padding: 88px 5%
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--electric);
+      margin-bottom: 10px
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(26px, 3.5vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+      margin-bottom: 14px
+    }
+
+    .section-sub {
+      font-size: 16px;
+      color: var(--text-mid);
+      max-width: 560px;
+      line-height: 1.8
+    }
+
+    .section-header {
+      margin-bottom: 56px
+    }
+
+    .section-header.center {
+      text-align: center
+    }
+
+    .section-header.center .section-sub {
+      margin: 0 auto
+    }
+
+    /* ── PLANS ── */
+    #plans {
+      background: var(--dark-2)
+    }
+
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px
+    }
+
+    .plan-card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      position: relative;
+      transition: all .3s;
+      cursor: pointer
+    }
+
+    .plan-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--electric);
+      box-shadow: var(--shadow-blue)
+    }
+
+    .plan-card.popular {
+      border-color: var(--electric);
+      box-shadow: 0 0 0 1px var(--electric), var(--shadow-blue)
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--electric);
+      color: var(--dark);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 16px;
+      border-radius: 50px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      white-space: nowrap
+    }
+
+    .plan-speed {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--electric);
+      line-height: 1
+    }
+
+    .plan-speed-unit {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 400;
+      margin-left: 4px;
+      font-family: 'Inter', sans-serif
+    }
+
+    .plan-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin: 6px 0 20px
+    }
+
+    .plan-price {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px
+    }
+
+    .plan-price span {
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--text-muted);
+      font-family: 'Inter', sans-serif
+    }
+
+    .plan-features {
+      list-style: none;
+      margin: 20px 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .plan-features li {
+      font-size: 14px;
+      color: var(--text-mid);
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    .plan-features li::before {
+      content: '✓';
+      width: 20px;
+      height: 20px;
+      background: rgba(0, 194, 255, 0.12);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--electric);
+      font-size: 10px;
+      font-weight: 700;
+      flex-shrink: 0
+    }
+
+    .plan-btn {
+      width: 100%;
+      padding: 13px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600
+    }
+
+    /* ── FEATURES ── */
+    #features {
+      background: var(--dark)
+    }
+
+    .features-bento {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: auto;
+      gap: 20px
+    }
+
+    .feat-cell {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      transition: all .3s
+    }
+
+    .feat-cell:hover {
+      border-color: var(--electric);
+      box-shadow: var(--shadow-blue)
+    }
+
+    .feat-cell.wide {
+      grid-column: span 2
+    }
+
+    .feat-cell.tall {
+      grid-row: span 2
+    }
+
+    .feat-icon {
+      font-size: 32px;
+      margin-bottom: 16px;
+      display: block
+    }
+
+    .feat-cell h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      letter-spacing: -0.2px
+    }
+
+    .feat-cell p {
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.75
+    }
+
+    .feat-speed-demo {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .speed-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px
+    }
+
+    .speed-bar-label {
+      width: 80px;
+      color: var(--text-muted);
+      flex-shrink: 0
+    }
+
+    .speed-bar-track {
+      flex: 1;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 3px;
+      overflow: hidden
+    }
+
+    .speed-bar-fill {
+      height: 100%;
+      border-radius: 3px;
+      background: linear-gradient(90deg, var(--electric-dark), var(--electric));
+      animation: barGrow 1.5s ease forwards
+    }
+
+    @keyframes barGrow {
+      from {
+        width: 0%
+      }
+
+      to {
+        width: var(--w)
+      }
+    }
+
+    .speed-bar-val {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--electric);
+      width: 55px;
+      text-align: right;
+      flex-shrink: 0
+    }
+
+    .coverage-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px
+    }
+
+    .coverage-pill {
+      background: rgba(0, 194, 255, 0.08);
+      border: 1px solid rgba(0, 194, 255, 0.18);
+      border-radius: 8px;
+      padding: 8px 10px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-mid)
+    }
+
+    .coverage-pill strong {
+      display: block;
+      color: var(--electric);
+      font-size: 14px;
+      font-weight: 700;
+      font-family: 'Space Grotesk', sans-serif
+    }
+
+    /* ── HOW IT WORKS ── */
+    #howitworks {
+      background: var(--dark-2)
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0;
+      position: relative
+    }
+
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: 10%;
+      right: 10%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--electric), var(--electric), transparent);
+      opacity: 0.25;
+      pointer-events: none
+    }
+
+    .step {
+      padding: 32px 24px;
+      text-align: center;
+      position: relative
+    }
+
+    .step-num {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--electric);
+      margin: 0 auto 20px;
+      position: relative;
+      z-index: 1;
+      transition: .3s
+    }
+
+    .step:hover .step-num {
+      background: var(--electric);
+      color: var(--dark);
+      box-shadow: var(--shadow-blue)
+    }
+
+    .step h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px
+    }
+
+    .step p {
+      font-size: 13.5px;
+      color: var(--text-mid);
+      line-height: 1.7
+    }
+
+    /* ── REPORT ISSUE ── */
+    #report {
+      background: var(--dark)
+    }
+
+    .report-wrap {
+      background: var(--panel);
+      border: 1px solid rgba(255, 71, 87, 0.25);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr
+    }
+
+    .report-left {
+      background: linear-gradient(135deg, #1A0A0E, #200D14);
+      padding: 48px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-right: 1px solid rgba(255, 71, 87, 0.15)
+    }
+
+    .report-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 71, 87, 0.12);
+      border: 1px solid rgba(255, 71, 87, 0.30);
+      color: #FF6B78;
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      width: fit-content
+    }
+
+    .report-badge::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      background: #FF4757;
+      border-radius: 50%;
+      animation: blink 1.5s infinite
+    }
+
+    .report-left h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 14px;
+      line-height: 1.2
+    }
+
+    .report-left p {
+      font-size: 15px;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 28px
+    }
+
+    .report-channels {
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .report-channel {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px
+    }
+
+    .report-channel-icon {
+      font-size: 18px;
+      width: 36px;
+      height: 36px;
+      background: rgba(255, 71, 87, 0.10);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0
+    }
+
+    .report-channel h4 {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 1px
+    }
+
+    .report-channel p {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.4
+    }
+
+    .report-right {
+      padding: 48px 40px
+    }
+
+    .report-right h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 24px
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px
+    }
+
+    .form-group label {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text-muted)
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: var(--dark-3);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--text);
+      outline: none;
+      transition: .2s;
+      resize: vertical
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(255, 255, 255, 0.22)
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: rgba(255, 71, 87, 0.5);
+      box-shadow: 0 0 0 3px rgba(255, 71, 87, 0.10)
+    }
+
+    .form-group select option {
+      background: var(--dark-3)
+    }
+
+    .form-group textarea {
+      min-height: 90px
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px
+    }
+
+    /* ── CONTACT / INQUIRY ── */
+    #contact {
+      background: var(--dark-2)
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 60px;
+      align-items: start
+    }
+
+    .contact-info .section-sub {
+      margin-bottom: 36px
+    }
+
+    .contact-channel {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 24px
+    }
+
+    .channel-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(0, 194, 255, 0.10);
+      border: 1px solid rgba(0, 194, 255, 0.20);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0
+    }
+
+    .channel-icon.green {
+      background: rgba(0, 255, 136, 0.10);
+      border-color: rgba(0, 255, 136, 0.20)
+    }
+
+    .contact-channel h4 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 3px
+    }
+
+    .contact-channel p,
+    .contact-channel a {
+      font-size: 15px;
+      color: var(--text);
+      text-decoration: none;
+      transition: .2s;
+      line-height: 1.4
+    }
+
+    .contact-channel a:hover {
+      color: var(--electric)
+    }
+
+    .contact-form-wrap {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius-lg);
+      padding: 36px
+    }
+
+    .contact-form-wrap h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 19px;
+      font-weight: 600;
+      margin-bottom: 24px
+    }
+
+    .contact-form-wrap .form-group input:focus,
+    .contact-form-wrap .form-group select:focus,
+    .contact-form-wrap .form-group textarea:focus {
+      border-color: var(--electric);
+      box-shadow: 0 0 0 3px var(--electric-glow)
+    }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials {
+      background: var(--dark)
+    }
+
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px
+    }
+
+    .testi-card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      transition: .3s
+    }
+
+    .testi-card:hover {
+      border-color: var(--electric);
+      box-shadow: var(--shadow-blue)
+    }
+
+    .testi-stars {
+      color: var(--electric);
+      font-size: 14px;
+      letter-spacing: 3px;
+      margin-bottom: 14px
+    }
+
+    .testi-text {
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 20px;
+      font-style: italic
+    }
+
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .testi-av {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(0, 194, 255, 0.15);
+      border: 1px solid rgba(0, 194, 255, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--electric);
+      flex-shrink: 0
+    }
+
+    .testi-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text)
+    }
+
+    .testi-plan {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 1px
+    }
+
+    /* ── FAQ ── */
+    #faq {
+      background: var(--dark-2)
+    }
+
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px
+    }
+
+    .faq-item {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: .25s
+    }
+
+    .faq-item.open {
+      border-color: var(--electric)
+    }
+
+    .faq-q {
+      padding: 18px 22px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      user-select: none
+    }
+
+    .faq-q span:first-child {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text)
+    }
+
+    .faq-arrow {
+      font-size: 18px;
+      color: var(--electric);
+      transition: .3s;
+      flex-shrink: 0
+    }
+
+    .faq-item.open .faq-arrow {
+      transform: rotate(45deg)
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s
+    }
+
+    .faq-a p {
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.8;
+      padding: 0 22px 18px
+    }
+
+    .faq-item.open .faq-a {
+      max-height: 200px
+    }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--dark-3), var(--dark-4));
+      border: 1px solid var(--panel-border);
+      border-radius: var(--radius-lg);
+      padding: 56px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      margin: 0 5% 80px
+    }
+
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(0, 194, 255, 0.10), transparent 70%);
+      pointer-events: none
+    }
+
+    .cta-banner::after {
+      content: '';
+      position: absolute;
+      bottom: -60px;
+      left: -60px;
+      width: 250px;
+      height: 250px;
+      background: radial-gradient(circle, rgba(0, 255, 136, 0.06), transparent 70%);
+      pointer-events: none
+    }
+
+    .cta-banner h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(24px, 3.5vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 14px
+    }
+
+    .cta-banner p {
+      font-size: 16px;
+      color: var(--text-mid);
+      margin-bottom: 32px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    .cta-banner .cta-btns {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark-2);
+      border-top: 1px solid var(--panel-border);
+      padding: 56px 5% 28px
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 48px
+    }
+
+    .footer-brand p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin: 14px 0 20px
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 8px
+    }
+
+    .social-btn {
+      width: 34px;
+      height: 34px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      transition: .2s;
+      text-decoration: none;
+      color: var(--text-muted);
+      border: 1px solid var(--border)
+    }
+
+    .social-btn:hover {
+      background: var(--electric);
+      color: var(--dark);
+      border-color: var(--electric)
+    }
+
+    .footer-col h4 {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 18px
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: rgba(255, 255, 255, 0.50);
+      font-size: 13.5px;
+      transition: .2s
+    }
+
+    .footer-links a:hover {
+      color: var(--electric)
+    }
+
+    .status-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--neon);
+      background: rgba(0, 255, 136, 0.07);
+      border: 1px solid rgba(0, 255, 136, 0.15);
+      border-radius: 8px;
+      padding: 8px 14px;
+      width: fit-content
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--neon);
+      border-radius: 50%;
+      animation: blink 2s infinite;
+      flex-shrink: 0
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.30)
+    }
+
+    /* ── MODALS ── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 14, 26, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto
+    }
+
+    .modal-overlay.active {
+      display: flex
+    }
+
+    .modal {
+      background: var(--dark-3);
+      border: 1px solid var(--panel-border);
+      border-radius: 24px;
+      max-width: 480px;
+      width: 100%;
+      max-height: calc(100vh - 32px);
+      overflow-y: auto;
+      position: relative;
+      animation: modalIn .3s ease;
+      margin: auto
+    }
+
+    @keyframes modalIn {
+      from {
+        transform: scale(.94) translateY(16px);
+        opacity: 0
+      }
+
+      to {
+        transform: scale(1) translateY(0);
+        opacity: 1
+      }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 32px;
+      height: 32px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 14px;
+      color: var(--text-muted);
+      transition: .2s;
+      z-index: 5;
+      line-height: 1
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 71, 87, 0.15);
+      border-color: #FF4757;
+      color: #FF4757
+    }
+
+    .modal-header {
+      padding: 28px 28px 20px;
+      border-bottom: 1px solid var(--border)
+    }
+
+    .modal-header h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px
+    }
+
+    .modal-header p {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px
+    }
+
+    .modal-body {
+      padding: 24px 28px 28px
+    }
+
+    .auth-tabs {
+      display: flex;
+      gap: 0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 22px
+    }
+
+    .auth-tab {
+      flex: 1;
+      padding: 10px;
+      text-align: center;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: .2s;
+      background: transparent;
+      border: none;
+      font-family: 'Inter', sans-serif;
+      color: var(--text-muted)
+    }
+
+    .auth-tab.active {
+      background: var(--electric);
+      color: var(--dark)
+    }
+
+    .auth-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 18px 0;
+      color: var(--text-muted);
+      font-size: 12px
+    }
+
+    .auth-divider::before,
+    .auth-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border)
+    }
+
+    .auth-social {
+      display: flex;
+      gap: 10px
+    }
+
+    .auth-social-btn {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      cursor: pointer;
+      font-size: 13px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      color: var(--text-mid);
+      transition: .2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px
+    }
+
+    .auth-social-btn:hover {
+      border-color: var(--electric);
+      color: var(--electric)
+    }
+
+    .forgot-link {
+      font-size: 12px;
+      color: var(--electric);
+      text-decoration: none;
+      display: block;
+      text-align: right;
+      margin-top: -8px;
+      margin-bottom: 18px
+    }
+
+    .forgot-link:hover {
+      text-decoration: underline
+    }
+
+    /* ── TOAST ── */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--dark-3);
+      border: 1px solid var(--panel-border);
+      color: var(--text);
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 500;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      z-index: 3000;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transform: translateY(80px);
+      opacity: 0;
+      transition: .4s cubic-bezier(.34, 1.56, .64, 1);
+      max-width: 300px
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1
+    }
+
+    .toast-icon {
+      width: 26px;
+      height: 26px;
+      background: var(--electric);
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+      color: var(--dark)
+    }
+
+    /* ── BACK TOP ── */
+    .back-top {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      width: 42px;
+      height: 42px;
+      background: var(--electric);
+      color: var(--dark);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 500;
+      box-shadow: 0 4px 16px rgba(0, 194, 255, 0.30);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: .3s;
+      border: none;
+      font-size: 17px;
+      font-weight: 700
+    }
+
+    .back-top.show {
+      opacity: 1;
+      transform: translateY(0)
+    }
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 48px
+      }
+
+      .hero-visual {
+        display: none
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr
+      }
+
+      .features-bento {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .feat-cell.wide {
+        grid-column: span 2
+      }
+
+      .report-wrap {
+        grid-template-columns: 1fr
+      }
+
+      .report-left {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 71, 87, 0.15)
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px
+      }
+    }
+
+    @media(max-width:768px) {
+
+      .nav-links,
+      .nav-actions {
+        display: none
+      }
+
+      .hamburger {
+        display: flex
+      }
+
+      .hero {
+        padding: 90px 5% 56px
+      }
+
+      .hero-stats {
+        flex-wrap: wrap
+      }
+
+      .hero-stat {
+        flex: 1 1 120px
+      }
+
+      .features-bento {
+        grid-template-columns: 1fr
+      }
+
+      .feat-cell.wide {
+        grid-column: span 1
+      }
+
+      .form-row {
+        grid-template-columns: 1fr
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 24px
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center
+      }
+
+      .cta-banner {
+        padding: 36px 24px
+      }
+
+      section {
+        padding: 60px 5%
+      }
+
+      .modal {
+        border-radius: 16px
+      }
+
+      @media(max-height:640px) {
+        .modal-header {
+          padding: 20px 22px 14px
+        }
+
+        .modal-body {
+          padding: 16px 22px 22px
+        }
+
+        .modal-body .form-group {
+          margin-bottom: 10px
+        }
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo" aria-label="YS Fiber">
+      <div class="logo-mark">YS</div>
+      <span class="logo-text">YS <span>Fiber</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#plans">Plans</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#howitworks">How It Works</a></li>
+      <li><a href="#report">Report Issue</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" onclick="openAuth()">Sign In</button>
+      <a href="#plans" class="btn btn-electric">Get Connected</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#plans" onclick="closeMenu()">Plans & Pricing</a>
+    <a href="#features" onclick="closeMenu()">Features</a>
+    <a href="#howitworks" onclick="closeMenu()">How It Works</a>
+    <a href="#report" onclick="closeMenu()">Report Issue</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+    <a href="#faq" onclick="closeMenu()">FAQ</a>
+    <div class="mobile-menu-btns">
+      <button class="btn btn-ghost" onclick="openAuth();closeMenu()">Sign In</button>
+      <a href="#plans" class="btn btn-electric" onclick="closeMenu()">Get Connected</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="fiber-line"></div>
+      <div class="fiber-line"></div>
+      <div class="fiber-line"></div>
+      <div class="fiber-line"></div>
+      <div class="fiber-line"></div>
+    </div>
+    <div class="hero-glow"></div>
+    <div class="hero-grid container">
+      <div class="hero-content">
+        <div class="hero-badge">⚡ Now Available – Fiber-to-the-Home</div>
+        <h1>Internet That <span class="highlight">Never Slows</span> You Down</h1>
+        <p>YS Fiber brings blazing-fast, ultra-reliable fiber optic internet to your home and business. Stream, work,
+          game — all at full speed, all the time.</p>
+        <div class="hero-cta">
+          <a href="#plans" class="btn btn-electric btn-lg">See Our Plans</a>
+          <a href="#contact" class="btn btn-outline-e btn-lg">Free Inquiry</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">1 Gbps</span>
+            <span class="hero-stat-label">Max Speed</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">99.9%</span>
+            <span class="hero-stat-label">Uptime SLA</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">&lt;5ms</span>
+            <span class="hero-stat-label">Avg Latency</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">24/7</span>
+            <span class="hero-stat-label">Local Support</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="speed-ring-wrap">
+          <svg viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="160" cy="160" r="140" stroke="rgba(0,194,255,0.08)" stroke-width="1" />
+            <circle cx="160" cy="160" r="110" stroke="rgba(0,194,255,0.06)" stroke-width="1" />
+            <circle cx="160" cy="160" r="80" stroke="rgba(0,194,255,0.05)" stroke-width="1" />
+            <circle cx="160" cy="160" r="148" stroke="rgba(0,194,255,0.18)" stroke-width="1.5" stroke-dasharray="4 6" />
+            <circle cx="160" cy="160" r="148" stroke="url(#arcGrad)" stroke-width="6" stroke-linecap="round"
+              stroke-dasharray="680 940" transform="rotate(-90 160 160)">
+              <animateTransform attributeName="transform" type="rotate" from="-90 160 160" to="270 160 160" dur="3s"
+                repeatCount="indefinite" />
+            </circle>
+            <defs>
+              <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#00C2FF" stop-opacity="0" />
+                <stop offset="100%" stop-color="#00C2FF" />
+              </linearGradient>
+            </defs>
+            <!-- tick marks -->
+            <g stroke="rgba(0,194,255,0.25)" stroke-width="1">
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(0 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(30 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(60 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(90 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(120 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(150 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(180 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(210 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(240 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(270 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(300 160 160)" />
+              <line x1="160" y1="12" x2="160" y2="22" transform="rotate(330 160 160)" />
+            </g>
+          </svg>
+          <div class="speed-center">
+            <div class="speed-num" id="speedNum">0</div>
+            <div class="speed-unit">Mbps</div>
+            <div class="speed-label">Download</div>
+          </div>
+          <div class="ping-badge">
+            <div class="ping-num">&lt;5ms</div>
+            <div class="ping-label">Ping</div>
+          </div>
+          <div class="uptime-badge">
+            <div class="uptime-num">99.9%</div>
+            <div class="uptime-label">Uptime</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-inner">
+      <span class="marquee-item"><span class="marquee-dot"></span> Blazing Fiber Speeds</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Unlimited Data</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> No Throttling</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> 24/7 Local Support</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Free Installation</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Symmetric Upload & Download</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Business Grade SLA</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Blazing Fiber Speeds</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Unlimited Data</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> No Throttling</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> 24/7 Local Support</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Free Installation</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Symmetric Upload & Download</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Business Grade SLA</span>
+    </div>
+  </div>
+
+  <!-- PLANS -->
+  <section id="plans">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">Pricing & Plans</p>
+        <h2 class="section-title">Pick Your Speed</h2>
+        <p class="section-sub">All plans include unlimited data, free installation, and 24/7 local technical support. No
+          hidden fees.</p>
+      </div>
+      <div class="plans-grid">
+        <div class="plan-card">
+          <div class="plan-speed">25<span class="plan-speed-unit">Mbps</span></div>
+          <div class="plan-name">Starter Home</div>
+          <div class="plan-price">₱ 799 <span>/ month</span></div>
+          <ul class="plan-features">
+            <li>Perfect for 1–2 users</li>
+            <li>Unlimited data</li>
+            <li>HD streaming & browsing</li>
+            <li>Free Wi-Fi modem</li>
+            <li>24/7 support</li>
+          </ul>
+          <button class="btn btn-outline-e plan-btn" onclick="openInquiry('Starter Home – 25 Mbps')">Subscribe
+            Now</button>
+        </div>
+        <div class="plan-card popular">
+          <div class="popular-tag">⚡ Most Popular</div>
+          <div class="plan-speed">100<span class="plan-speed-unit">Mbps</span></div>
+          <div class="plan-name">Power Home</div>
+          <div class="plan-price">₱ 1,299 <span>/ month</span></div>
+          <ul class="plan-features">
+            <li>Perfect for 3–5 users</li>
+            <li>Unlimited data, no throttling</li>
+            <li>4K streaming + gaming</li>
+            <li>Free Wi-Fi 6 router</li>
+            <li>Priority 24/7 support</li>
+            <li>Free installation</li>
+          </ul>
+          <button class="btn btn-electric plan-btn" onclick="openInquiry('Power Home – 100 Mbps')">Subscribe
+            Now</button>
+        </div>
+        <div class="plan-card">
+          <div class="plan-speed">300<span class="plan-speed-unit">Mbps</span></div>
+          <div class="plan-name">Ultra Home</div>
+          <div class="plan-price">₱ 1,899 <span>/ month</span></div>
+          <ul class="plan-features">
+            <li>Perfect for large families</li>
+            <li>Unlimited data, zero lag</li>
+            <li>8K + multi-device</li>
+            <li>Free enterprise router</li>
+            <li>VIP 24/7 support</li>
+            <li>Free installation + setup</li>
+          </ul>
+          <button class="btn btn-outline-e plan-btn" onclick="openInquiry('Ultra Home – 300 Mbps')">Subscribe
+            Now</button>
+        </div>
+        <div class="plan-card" style="border-color:rgba(0,255,136,0.25)">
+          <div class="plan-speed" style="color:var(--neon)">1<span class="plan-speed-unit">Gbps</span></div>
+          <div class="plan-name">Business Pro</div>
+          <div class="plan-price">₱ 3,499 <span>/ month</span></div>
+          <ul class="plan-features">
+            <li>Dedicated fiber line</li>
+            <li>Symmetric upload & download</li>
+            <li>Static IP address</li>
+            <li>SLA-guaranteed 99.9% uptime</li>
+            <li>Dedicated account manager</li>
+            <li>Free enterprise setup</li>
+          </ul>
+          <button class="btn plan-btn"
+            style="background:rgba(0,255,136,0.12);border:1.5px solid var(--neon);color:var(--neon)"
+            onclick="openInquiry('Business Pro – 1 Gbps')">Contact Sales</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Why Choose YS Fiber</p>
+        <h2 class="section-title">Built Different.<br>Built Better.</h2>
+        <p class="section-sub">Pure fiber optic, no copper. What that means for you: consistent speeds, rain or shine,
+          peak hour or midnight.</p>
+      </div>
+      <div class="features-bento">
+        <div class="feat-cell wide">
+          <span class="feat-icon">⚡</span>
+          <h3>Consistent Speeds — Every Hour</h3>
+          <p>Unlike cable or DSL, fiber optic doesn't share bandwidth with your neighbors. Your 100 Mbps plan delivers
+            100 Mbps — at 3 AM or 8 PM on a Friday.</p>
+          <div class="feat-speed-demo">
+            <div class="speed-bar-row">
+              <span class="speed-bar-label">YS Fiber</span>
+              <div class="speed-bar-track">
+                <div class="speed-bar-fill" style="--w:96%"></div>
+              </div>
+              <span class="speed-bar-val">100 Mbps</span>
+            </div>
+            <div class="speed-bar-row">
+              <span class="speed-bar-label">Cable</span>
+              <div class="speed-bar-track">
+                <div class="speed-bar-fill" style="--w:55%;background:linear-gradient(90deg,#3A4060,#5A6080)"></div>
+              </div>
+              <span class="speed-bar-val" style="color:var(--text-muted)">~55 Mbps</span>
+            </div>
+            <div class="speed-bar-row">
+              <span class="speed-bar-label">DSL</span>
+              <div class="speed-bar-track">
+                <div class="speed-bar-fill" style="--w:22%;background:linear-gradient(90deg,#2A2A3A,#3A3A50)"></div>
+              </div>
+              <span class="speed-bar-val" style="color:var(--text-muted)">~22 Mbps</span>
+            </div>
+          </div>
+        </div>
+        <div class="feat-cell">
+          <span class="feat-icon">🔒</span>
+          <h3>Secure Connection</h3>
+          <p>Fiber optic signals can't be tapped the way copper lines can. Your data travels as pulses of light —
+            inherently more secure.</p>
+        </div>
+        <div class="feat-cell">
+          <span class="feat-icon">🌐</span>
+          <h3>Coverage Areas</h3>
+          <p>Expanding fast across the region. Check if fiber is already in your street.</p>
+          <div class="coverage-grid">
+            <div class="coverage-pill"><strong>✓</strong>Zone 1</div>
+            <div class="coverage-pill"><strong>✓</strong>Zone 2</div>
+            <div class="coverage-pill"><strong>✓</strong>Zone 3</div>
+            <div class="coverage-pill"><strong>✓</strong>Downtown</div>
+            <div class="coverage-pill"><strong>~</strong>Suburbs</div>
+            <div class="coverage-pill"><strong>~</strong>Outskirts</div>
+          </div>
+        </div>
+        <div class="feat-cell">
+          <span class="feat-icon">📡</span>
+          <h3>Zero Signal Degradation</h3>
+          <p>Fiber carries light signals that don't weaken over distance the way copper does. Crystal-clear signal from
+            node to your home.</p>
+        </div>
+        <div class="feat-cell">
+          <span class="feat-icon">🛠️</span>
+          <h3>24/7 Local Tech Support</h3>
+          <p>Real humans, not bots. Our local technicians respond fast — most issues resolved remotely within the hour,
+            on-site same day.</p>
+        </div>
+        <div class="feat-cell">
+          <span class="feat-icon">♾️</span>
+          <h3>Truly Unlimited Data</h3>
+          <p>No data caps. No soft limits. No throttling after 50 GB. Stream, work, upload, game — we never slow you
+            down.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="howitworks">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">Get Connected</p>
+        <h2 class="section-title">Up & Running in 4 Steps</h2>
+        <p class="section-sub">From inquiry to fast internet — we make the process smooth and hassle-free.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Choose a Plan</h3>
+          <p>Pick the speed that fits your household or business. Not sure? Our team will recommend the best option for
+            free.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Submit Inquiry</h3>
+          <p>Fill out the inquiry form or call us. We'll check coverage in your area and confirm your installation
+            schedule.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Free Installation</h3>
+          <p>Our certified technicians install your fiber line and set up your router — usually within 1–3 business
+            days.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Enjoy Fast Internet</h3>
+          <p>You're online. Stream, work, game at full fiber speed. Our team stays on call 24/7 for anything you need.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPORT ISSUE -->
+  <section id="report">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label" style="color:#FF6B78">Support Center</p>
+        <h2 class="section-title">Report an Internet Issue</h2>
+        <p class="section-sub">Lost connection, slow speeds, or hardware problems — report it here and our team will
+          respond fast.</p>
+      </div>
+      <div class="report-wrap">
+        <div class="report-left">
+          <div class="report-badge">🔴 Live Support</div>
+          <h2>We're Here to Fix It Fast</h2>
+          <p>Our local technical team monitors the network 24/7. Most issues are resolved remotely within 1 hour.
+            On-site visits are scheduled same day.</p>
+          <div class="report-channels">
+            <div class="report-channel">
+              <div class="report-channel-icon">📞</div>
+              <div>
+                <h4>Hotline</h4>
+                <p>+63 9XX XXX XXXX · Available 24/7</p>
+              </div>
+            </div>
+            <div class="report-channel">
+              <div class="report-channel-icon">💬</div>
+              <div>
+                <h4>Viber / SMS</h4>
+                <p>Send "REPORT [Account#] [Issue]" to our Viber</p>
+              </div>
+            </div>
+            <div class="report-channel">
+              <div class="report-channel-icon">📧</div>
+              <div>
+                <h4>Email Support</h4>
+                <p>support@ysfiber.com · Reply within 2 hrs</p>
+              </div>
+            </div>
+            <div class="report-channel">
+              <div class="report-channel-icon">📝</div>
+              <div>
+                <h4>Online Ticket (this form →)</h4>
+                <p>Track your ticket status online</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="report-right">
+          <h3>Submit a Support Ticket</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="r-name" placeholder="Juan dela Cruz">
+            </div>
+            <div class="form-group">
+              <label>Account Number</label>
+              <input type="text" id="r-acct" placeholder="YS-00000">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone / Viber</label>
+              <input type="tel" id="r-phone" placeholder="+63 9XX XXX XXXX">
+            </div>
+            <div class="form-group">
+              <label>Issue Type</label>
+              <select id="r-type">
+                <option value="">Select issue type</option>
+                <option>No Internet Connection</option>
+                <option>Slow / Intermittent Connection</option>
+                <option>Wi-Fi Not Working</option>
+                <option>Fiber Line / Cable Damage</option>
+                <option>Router / Modem Issue</option>
+                <option>Billing / Account Concern</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Address / Location</label>
+            <input type="text" id="r-address" placeholder="Street, Barangay, City">
+          </div>
+          <div class="form-group">
+            <label>Describe the Problem</label>
+            <textarea id="r-desc"
+              placeholder="Describe when it started, what lights are showing on the router, what you've already tried…"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Urgency Level</label>
+            <select id="r-urgency">
+              <option value="">Select urgency</option>
+              <option>🔴 Critical – Completely offline</option>
+              <option>🟡 High – Major disruption</option>
+              <option>🟢 Normal – Minor issue</option>
+            </select>
+          </div>
+          <button class="btn btn-danger" style="width:100%;justify-content:center" onclick="submitReport()">🚨 Submit
+            Report</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">Customer Stories</p>
+        <h2 class="section-title">What Subscribers Say</h2>
+        <p class="section-sub">Real reviews from real customers who made the switch to YS Fiber.</p>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Switched from our old provider and the difference is night and day. No more buffering
+            during movie night — the whole family is connected without issues."</p>
+          <div class="testi-author">
+            <div class="testi-av">M</div>
+            <div>
+              <p class="testi-name">Maria Santos</p>
+              <p class="testi-plan">Power Home – 100 Mbps</p>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Nagreport ko ng issue ug naayos in 30 minutes! Nag-online ticket ko ug within the hour
+            nag-chat na ang tech team. Super responsive gyud sila."</p>
+          <div class="testi-author">
+            <div class="testi-av">R</div>
+            <div>
+              <p class="testi-name">Ronaldo Lim</p>
+              <p class="testi-plan">Ultra Home – 300 Mbps</p>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"As a remote worker, reliable internet is everything. YS Fiber has been rock solid for 8
+            months — not a single outage. Our Zoom calls finally work perfectly."</p>
+          <div class="testi-author">
+            <div class="testi-av">J</div>
+            <div>
+              <p class="testi-name">Jessica Reyes</p>
+              <p class="testi-plan">Power Home – 100 Mbps</p>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Business Pro plan for our shop — 1 Gbps is incredible. POS, CCTV, and staff devices all
+            running smooth. The static IP for our server was the dealbreaker for us."</p>
+          <div class="testi-author">
+            <div class="testi-av">A</div>
+            <div>
+              <p class="testi-name">Arvin Cruz</p>
+              <p class="testi-plan">Business Pro – 1 Gbps</p>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Installation was quick — only took about 2 hours. The technicians were professional and
+            cleaned up after themselves. Connection has been flawless since day one."</p>
+          <div class="testi-author">
+            <div class="testi-av">K</div>
+            <div>
+              <p class="testi-name">Kevin Ong</p>
+              <p class="testi-plan">Starter Home – 25 Mbps</p>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Price is very reasonable compared to the speed you get. My kids do online classes, I
+            work from home, and my husband streams — lahat kaya ng 100 Mbps plan."</p>
+          <div class="testi-author">
+            <div class="testi-av">L</div>
+            <div>
+              <p class="testi-name">Luz Fernandez</p>
+              <p class="testi-plan">Power Home – 100 Mbps</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / INQUIRY -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title">Ready to Connect?</h2>
+          <p class="section-sub" style="margin-bottom:36px">Have questions about coverage, plans, or pricing? Our team
+            is ready to help — reach out and we'll get back to you fast.</p>
+          <div class="contact-channel">
+            <div class="channel-icon">📞</div>
+            <div>
+              <h4>Phone / Viber</h4>
+              <a href="tel:+639XXXXXXXXX">+63 9XX XXX XXXX</a>
+            </div>
+          </div>
+          <div class="contact-channel">
+            <div class="channel-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:hello@ysfiber.com">hello@ysfiber.com</a>
+            </div>
+          </div>
+          <div class="contact-channel">
+            <div class="channel-icon green">💬</div>
+            <div>
+              <h4>Facebook Messenger</h4>
+              <a href="#">fb.com/YSFiberInternet</a>
+            </div>
+          </div>
+          <div class="contact-channel">
+            <div class="channel-icon">📍</div>
+            <div>
+              <h4>Service Area</h4>
+              <p style="color:var(--text-mid)">Zone 1–3, Downtown, surrounding barangays. Expanding monthly.</p>
+            </div>
+          </div>
+          <div class="contact-channel">
+            <div class="channel-icon">🕒</div>
+            <div>
+              <h4>Office Hours</h4>
+              <p style="color:var(--text-mid)">Mon–Sat 8:00 AM – 8:00 PM · Emergency support 24/7</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <h3>Send an Inquiry</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" id="c-fname" placeholder="Juan">
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" id="c-lname" placeholder="Santos">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="c-email" placeholder="juan@email.com">
+          </div>
+          <div class="form-group">
+            <label>Phone / Viber</label>
+            <input type="tel" id="c-phone" placeholder="+63 9XX XXX XXXX">
+          </div>
+          <div class="form-group">
+            <label>Address</label>
+            <input type="text" id="c-address" placeholder="Street, Barangay, City">
+          </div>
+          <div class="form-group">
+            <label>Plan of Interest</label>
+            <select id="c-plan">
+              <option value="">Select a plan</option>
+              <option>Starter Home – 25 Mbps (₱799/mo)</option>
+              <option>Power Home – 100 Mbps (₱1,299/mo)</option>
+              <option>Ultra Home – 300 Mbps (₱1,899/mo)</option>
+              <option>Business Pro – 1 Gbps (₱3,499/mo)</option>
+              <option>Not sure – I need a recommendation</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message (optional)</label>
+            <textarea id="c-msg" placeholder="Any questions, specific requirements, or address details…"></textarea>
+          </div>
+          <button class="btn btn-electric"
+            style="width:100%;justify-content:center;padding:14px;border-radius:10px;font-size:14px"
+            onclick="submitInquiry()">⚡ Send Inquiry</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">FAQ</p>
+        <h2 class="section-title">Common Questions</h2>
+        <p class="section-sub">Everything you need to know before getting connected.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q"><span>Is installation really free?</span><span class="faq-arrow">+</span></div>
+          <div class="faq-a">
+            <p>Yes — standard installation within our covered service areas is completely free. This includes laying the
+              fiber drop cable to your home, installing the ONT (modem), and setting up your Wi-Fi router. Additional
+              charges may apply only for long cable runs in hard-to-reach locations.</p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q"><span>Is there a contract lock-in?</span><span class="faq-arrow">+</span></div>
+          <div class="faq-a">
+            <p>Our standard plans are month-to-month — no long-term lock-in required. We also offer discounted annual
+              plans for customers who prefer to lock in at a lower rate. You can cancel anytime with 30 days' notice.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q"><span>What happens if my internet goes down?</span><span class="faq-arrow">+</span></div>
+          <div class="faq-a">
+            <p>You can report the issue through our online form on this page, call our 24/7 hotline, or message us on
+              Viber. Our team monitors the network around the clock. Remote issues are typically resolved within 1 hour;
+              on-site technician visits are scheduled the same day.</p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q"><span>How long does installation take?</span><span class="faq-arrow">+</span></div>
+          <div class="faq-a">
+            <p>From the time your application is confirmed, installation is typically completed within 1–3 business
+              days. The installation itself takes about 2–4 hours depending on the layout of your home.</p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q"><span>Can I keep my plan if I move?</span><span class="faq-arrow">+</span></div>
+          <div class="faq-a">
+            <p>Yes! If you're moving within our coverage area, we can transfer your service to your new address. Contact
+              our team at least 5 days before your move and we'll schedule a transfer installation at no extra charge.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <div class="faq-q"><span>Is the Business Pro plan really unlimited?</span><span class="faq-arrow">+</span>
+          </div>
+          <div class="faq-a">
+            <p>Yes. All YS Fiber plans — including Business Pro — are genuinely unlimited with no data caps, no
+              throttling, and no fair-use restrictions. Business Pro also comes with a dedicated fiber line and a
+              guaranteed SLA, meaning you're not sharing bandwidth with residential users.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <div class="cta-banner">
+    <p class="section-label" style="text-align:center">Limited Slots Available</p>
+    <h2>Get Connected to YS Fiber Today</h2>
+    <p>Check coverage in your area and lock in your plan. Installation slots fill up fast — don't wait.</p>
+    <div class="cta-btns">
+      <a href="#plans" class="btn btn-electric btn-lg">View Plans & Pricing</a>
+      <a href="#contact" class="btn btn-outline-e btn-lg">Free Inquiry</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" aria-label="YS Fiber">
+            <div class="logo-mark">YS</div>
+            <span class="logo-text">YS <span>Fiber</span></span>
+          </a>
+          <p>Fast, reliable fiber internet for homes and businesses. Built for people who demand more from their
+            connection.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Facebook">f</a>
+            <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+            <a href="#" class="social-btn" aria-label="Viber">📱</a>
+            <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Plans</h4>
+          <ul class="footer-links">
+            <li><a href="#plans">Starter Home – 25 Mbps</a></li>
+            <li><a href="#plans">Power Home – 100 Mbps</a></li>
+            <li><a href="#plans">Ultra Home – 300 Mbps</a></li>
+            <li><a href="#plans">Business Pro – 1 Gbps</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#report">Report an Issue</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#" onclick="openAuth()">My Account</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Network Status</h4>
+          <div class="status-row"><span class="status-dot"></span> All Systems Operational</div>
+          <ul class="footer-links" style="margin-top:14px">
+            <li><a href="#">Coverage Map</a></li>
+            <li><a href="#">Speed Test</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 YS Fiber. All rights reserved. Fast & Reliable Fiber Internet Provider.</span>
+        <span>SEO-Optimized · Powered by GHL Marketing</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AUTH MODAL -->
+  <div class="modal-overlay" id="authModal" role="dialog" aria-modal="true" aria-label="Sign in or register">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('authModal')" aria-label="Close">✕</button>
+      <div class="modal-header">
+        <h2>Welcome to YS Fiber</h2>
+        <p>Sign in to manage your account and track reports</p>
+      </div>
+      <div class="modal-body">
+        <div class="auth-tabs">
+          <button class="auth-tab active" onclick="switchTab(event,'loginF')">Sign In</button>
+          <button class="auth-tab" onclick="switchTab(event,'registerF')">Register</button>
+        </div>
+        <div id="loginF">
+          <div class="form-group"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+          <div class="form-group"><label>Password</label><input type="password" placeholder="Enter your password"></div>
+          <a href="#" class="forgot-link">Forgot password?</a>
+          <button class="btn btn-electric"
+            style="width:100%;justify-content:center;padding:13px;border-radius:10px;margin-bottom:16px"
+            onclick="fakeLogin()">Sign In</button>
+        </div>
+        <div id="registerF" style="display:none">
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" placeholder="Juan"></div>
+            <div class="form-group"><label>Last Name</label><input type="text" placeholder="Santos"></div>
+          </div>
+          <div class="form-group"><label>Email</label><input type="email" placeholder="juan@email.com"></div>
+          <div class="form-group"><label>Phone / Viber</label><input type="tel" placeholder="+63 9XX XXX XXXX"></div>
+          <div class="form-group"><label>Account Number (if existing)</label><input type="text"
+              placeholder="YS-00000 (leave blank if new)"></div>
+          <div class="form-group"><label>Password</label><input type="password" placeholder="Create a password"></div>
+          <button class="btn btn-electric"
+            style="width:100%;justify-content:center;padding:13px;border-radius:10px;margin-bottom:16px"
+            onclick="fakeLogin()">Create Account</button>
+        </div>
+        <div class="auth-divider">or continue with</div>
+        <div class="auth-social">
+          <button class="auth-social-btn" onclick="showToast('Google sign-in coming soon')">🔍 Google</button>
+          <button class="auth-social-btn" onclick="showToast('Facebook sign-in coming soon')">f Facebook</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INQUIRY MODAL (pre-filled plan) -->
+  <div class="modal-overlay" id="inquiryModal" role="dialog" aria-modal="true" aria-label="Subscribe inquiry">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('inquiryModal')" aria-label="Close">✕</button>
+      <div class="modal-header">
+        <h2>Subscribe to YS Fiber</h2>
+        <p id="inquiryPlanLabel">Inquiring about: —</p>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="Juan"></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Santos"></div>
+        </div>
+        <div class="form-group"><label>Phone / Viber</label><input type="tel" placeholder="+63 9XX XXX XXXX"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="juan@email.com"></div>
+        <div class="form-group"><label>Complete Address</label><input type="text" placeholder="Street, Barangay, City">
+        </div>
+        <div class="form-group"><label>Preferred Installation Date</label><input type="date"></div>
+        <div class="form-group"><label>Notes (optional)</label><textarea
+            placeholder="Any questions or special instructions…" style="min-height:70px"></textarea></div>
+        <button class="btn btn-electric" style="width:100%;justify-content:center;padding:13px;border-radius:10px"
+          onclick="submitPlanInquiry()">⚡ Submit Subscription Request</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <div class="toast-icon">✓</div>
+    <span id="toastMsg"></span>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    aria-label="Back to top">↑</button>
+
+  <script>
+    /* Speed counter animation */
+    let speedTarget = 0, speedCurrent = 0, speedTimer;
+    function animateSpeed(target) {
+      clearInterval(speedTimer);
+      speedTarget = target;
+      speedTimer = setInterval(() => {
+        const diff = speedTarget - speedCurrent;
+        speedCurrent += Math.ceil(diff * 0.12);
+        if (Math.abs(speedCurrent - speedTarget) < 2) { speedCurrent = speedTarget; clearInterval(speedTimer); }
+        document.getElementById('speedNum').textContent = speedCurrent;
+      }, 16);
+    }
+    setTimeout(() => animateSpeed(1000), 800);
+    setInterval(() => {
+      const speeds = [250, 500, 750, 1000];
+      const next = speeds[Math.floor(Math.random() * speeds.length)];
+      animateSpeed(next);
+      setTimeout(() => animateSpeed(1000), 2000);
+    }, 5000);
+
+    /* FAQ toggle */
+    function toggleFaq(item) {
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+
+    /* Modals */
+    function openAuth() { document.getElementById('authModal').classList.add('active'); document.body.style.overflow = 'hidden'; }
+    function openInquiry(plan) {
+      document.getElementById('inquiryPlanLabel').textContent = 'Inquiring about: ' + plan;
+      document.getElementById('inquiryModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(id) { document.getElementById(id).classList.remove('active'); document.body.style.overflow = ''; }
+    document.querySelectorAll('.modal-overlay').forEach(el => {
+      el.addEventListener('click', function (e) { if (e.target === this) closeModal(this.id); });
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.modal-overlay.active').forEach(m => closeModal(m.id)); });
+
+    /* Auth tabs */
+    function switchTab(e, formId) {
+      document.querySelectorAll('.auth-tab').forEach(t => t.classList.remove('active'));
+      e.target.classList.add('active');
+      document.getElementById('loginF').style.display = formId === 'loginF' ? 'block' : 'none';
+      document.getElementById('registerF').style.display = formId === 'registerF' ? 'block' : 'none';
+    }
+    function fakeLogin() { closeModal('authModal'); showToast('👋 Welcome! You are now signed in.'); }
+
+    /* Form submissions */
+    function submitReport() {
+      const name = document.getElementById('r-name').value.trim();
+      const type = document.getElementById('r-type').value;
+      if (!name || !type) { showToast('⚠️ Please fill in your name and issue type'); return; }
+      showToast('🚨 Report submitted! Ticket #YS-' + Math.floor(1000 + Math.random() * 9000) + ' created. Our team will contact you shortly.');
+      ['r-name', 'r-acct', 'r-phone', 'r-address', 'r-desc'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+      document.getElementById('r-type').value = '';
+      document.getElementById('r-urgency').value = '';
+    }
+    function submitInquiry() {
+      const name = document.getElementById('c-fname').value.trim();
+      const phone = document.getElementById('c-phone').value.trim();
+      if (!name || !phone) { showToast('⚠️ Please fill in your name and phone number'); return; }
+      showToast('⚡ Inquiry sent! We\'ll contact you within 24 hours.');
+      ['c-fname', 'c-lname', 'c-email', 'c-phone', 'c-address', 'c-msg'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+      document.getElementById('c-plan').value = '';
+    }
+    function submitPlanInquiry() { closeModal('inquiryModal'); showToast('⚡ Subscription request sent! Our team will confirm your schedule within 24 hours.'); }
+
+    /* Nav / scroll */
+    function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+    function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); }
+    window.addEventListener('scroll', () => {
+      document.getElementById('backTop').classList.toggle('show', window.scrollY > 400);
+    });
+
+    /* Toast */
+    let toastTimer;
+    function showToast(msg) {
+      clearTimeout(toastTimer);
+      const t = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      t.classList.add('show');
+      toastTimer = setTimeout(() => t.classList.remove('show'), 4000);
+    }
+  </script>
+</body>
+
+</html>
